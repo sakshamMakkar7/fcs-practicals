@@ -1,7 +1,7 @@
 # Fundamentals of Computer Science (26CSE0107) — Practical Repository
 
-- **Name:** Tanya
-- **Roll No:** 2610990368
+- **Name:** Saksham Makkar
+- **Roll No:** 2610990677
 - **Semester / Batch:** 1st Semester, 2026
 - **Subject:** Fundamentals of Computer Science (26CSE0107)
 - **Submitted To:** Dr. Deepinder Singh Wadhva (Associate Professor, CSE)
